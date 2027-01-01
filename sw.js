@@ -1,5 +1,5 @@
 /* Bewaart alle bestanden op het toestel. Verhoog VERSION bij elke wijziging. */
-const VERSION='speelkist-4';
+const VERSION='speelkist-5';
 const A=['pop','drop','jump','coin','no','hit','spring','splash','munch','good','win','lose','pour','slurp'],G=['kameleon','moestuin','ijssalon','slak','picknick','monster','otter'];
 const RACER=["racer/audio/bel.mp3", "racer/audio/boost.mp3", "racer/audio/coin.mp3", "racer/audio/drop.mp3", "racer/audio/hit.mp3", "racer/audio/jump.mp3", "racer/audio/lose.mp3", "racer/audio/m_jungle.mp3", "racer/audio/m_pool.mp3", "racer/audio/m_woud.mp3", "racer/audio/pak.mp3", "racer/audio/pop.mp3", "racer/audio/sfeer.mp3", "racer/audio/splash.mp3", "racer/audio/toet.mp3", "racer/audio/tol.mp3", "racer/audio/v_eerste.mp3", "racer/audio/v_klaar.mp3", "racer/audio/v_laatste.mp3", "racer/audio/v_welkom.mp3", "racer/audio/win.mp3", "racer/fredoka.woff2", "racer/img/kaart.jpg", "racer/img/m_avond.jpg", "racer/img/m_dag.jpg", "racer/img/m_nacht.jpg", "racer/img/p_boing.png", "racer/img/p_klieder.png", "racer/img/p_kwebbel.png", "racer/img/p_plons.png", "racer/img/p_sloom.png", "racer/img/p_vlek.png", "racer/index.html", "racer/style.css", "racer/toetertoer.js"];
 const FILES=[...RACER,'./','index.html','style.css','manifest.webmanifest','assets/fredoka.woff2','assets/icon-180.png','assets/icon-192.png','assets/icon-512.png','js/core.js',

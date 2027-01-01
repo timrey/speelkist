@@ -75,6 +75,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .ov{position:absolute;inset:0;background:#08221c99;display:grid;place-items:safe center;overflow:auto;padding:calc(var(--st) + 12px) calc(var(--sr) + 16px) calc(var(--sb) + 12px) calc(var(--sl) + 16px)}
 .box{background:var(--cream);color:var(--ink);border-radius:26px;padding:20px 24px;width:min(400px,100%);display:flex;flex-direction:column;gap:12px;text-align:center}
 .box h2{font-size:31px;line-height:1.05;font-weight:700}
+.box p{font-size:18px}
 .box .big,.box .sm{width:100%}.box .sm{background:#e9d6ac}
 .ov.res{place-items:safe center end;background:linear-gradient(90deg,#08221c00 30%,#08221cb0)}
 .res .box{width:min(430px,100%);gap:9px;padding:15px 20px}
@@ -88,3 +89,4 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @keyframes sy{0%{transform:scale(.4);opacity:0}15%{transform:scale(1.1);opacity:1}25%{transform:none}80%{opacity:1}100%{opacity:0;transform:translateY(-20px)}}
 @keyframes pp{40%{transform:scale(1.35)}}@keyframes pu{50%{transform:scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.act .it.has{animation:none}}
+.tiny .ov.res{padding-top:calc(var(--st) + 6px);padding-bottom:calc(var(--sb) + 4px)}.tiny .res .box{padding:8px 18px;gap:5px}.tiny .res .box h2{font-size:22px}.tiny .res .sts svg{width:30px;height:30px}
