@@ -58,3 +58,4 @@ button.round svg{width:24px;height:24px;display:block}
 .card.wide{grid-column:1/-1}.card.wide canvas{aspect-ratio:2/1}
 .ov.low{place-items:end center;background:#2b214060;padding-bottom:calc(var(--sb) + 16px)}
 .card.racer img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-bottom:3px solid var(--ink)}
+.box textarea{width:100%;border:3px solid var(--ink);border-radius:14px;padding:10px;font:500 16px/1.3 Fredoka,system-ui,sans-serif;background:#fff;color:var(--ink);resize:none;-webkit-user-select:text;user-select:text}.box .msg{margin:0;font-weight:600}.box .msg:empty{display:none}

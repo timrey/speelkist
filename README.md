@@ -12,3 +12,5 @@ Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame
 - Bron in `racer-bron/src`. Bouwen: `npm i three@0.188.0 esbuild` en `npx esbuild src/game.js --bundle --minify --target=safari16 --outfile=../racer/toetertoer.js`.
 - 3D-bibliotheek: three.js (MIT). Nieuwe bestanden in `racer/` ook in `RACER` in `sw.js` zetten.
 - Muziek, geluiden en stem: ElevenLabs. Records en sterren staan alleen op het toestel (`toetertoer-v1`).
+- App-icoon: `assets/app-*.png`. Geef een nieuw icoon een nieuwe bestandsnaam, anders blijft Safari het oude tonen.
+- "Voortgang meenemen" (bij de spelerskeuze) maakt een code met de gegevens van `speelkist-v1`, `toetertoer-v1` en `toetertoer-v2`.
