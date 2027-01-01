@@ -12,6 +12,8 @@ Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame
 - Bron in `racer-bron/src`. Bouwen: `npm i three@0.188.0 esbuild` en `npx esbuild src/game.js --bundle --minify --target=safari16 --outfile=../racer/toetertoer.js`.
 - 3D-bibliotheek: three.js (MIT). Nieuwe bestanden in `racer/` ook in `RACER` in `sw.js` zetten.
 - Muziek, geluiden en stem: ElevenLabs. Records, sterren en kleren staan alleen op het toestel (`toetertoer-v2`, per speler van Speelkist; `toetertoer-v1` is de oude gedeelde stand).
-- Werelden komen vrij met verzamelde sterren (`NEED` in `game.js`: Ruimte 5, Snoepland 12, Onderwater 20). Aankleden: lijst en modellen in `look.js`, plaatjes in `racer/img/spul.webp` (maken met `racer-bron/spul.cjs`). Ids in `look.js` niet hernoemen: ze zitten in de bewaarde spelers.
+- Banen komen vrij met verzamelde sterren (`NEED` in `game.js`). Elke wereld heeft twee banen (`src/track.js`); nieuwe bochten nakijken met `chk.mjs`. Aankleden: lijst en modellen in `look.js`, plaatjes in `racer/img/spul.webp` (maken met `racer-bron/spul.cjs`). Ids in `look.js` niet hernoemen: ze zitten in de bewaarde spelers.
 - App-icoon: `assets/app-*.png`. Geef een nieuw icoon een nieuwe bestandsnaam, anders blijft Safari het oude tonen.
 - "Voortgang meenemen" (bij de spelerskeuze) maakt een code met de gegevens van `speelkist-v1`, `toetertoer-v1` en `toetertoer-v2`.
+- Soorten races: race, beker (`CUPS`), tijdrit (medailletijden `MEDT`, meten met `t16.cjs`) en met twee. Opdrachten: `OPS`; ids niet hernoemen. De schim van de tijdrit staat in `toetertoer-schim` en mag verloren gaan.
+- Uitbrengen: `python3 uit.py [nieuwe bestanden]` kopieert alles, verhoogt `VERSION` en maakt de zip.
