@@ -153,7 +153,7 @@ s{text-decoration:none;display:block;width:100%;height:100%}s svg{width:60%;heig
 .vs .d2 u svg{color:var(--ink);fill:var(--ink)}.vs .d2 u svg path{stroke:var(--ink)}
 .mds button{white-space:nowrap}.tiny .pick{justify-content:flex-start}.tiny .mds button{padding:5px 11px;font-size:15px}.tiny .pick .seg button{padding-left:10px;padding-right:10px;font-size:15px}.tiny .pick .opt{gap:6px;flex-wrap:nowrap}.tiny .cards span svg{width:16px;height:16px}.tiny .cards .gt{font-size:13px}.tiny .pick .row{padding-bottom:4px}
 
-.por{grid-template-columns:repeat(6,1fr);width:min(100%,366px);gap:5px}.tiny .por{width:min(100%,310px)}
+.por{grid-template-columns:repeat(7,1fr);width:min(100%,376px);gap:5px}.tiny .por{width:min(100%,330px);gap:4px}
 .tiny .gar .row{gap:8px}.tiny .gar .row .big,.tiny .gar .row .sm{font-size:16px;padding-left:10px;padding-right:10px;min-width:0}
 .pos>svg{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.08em}.kl.rood{background:#e8432f;color:#fff}.info .kl{font-variant-numeric:tabular-nums}.pick .mds button{padding-left:12px;padding-right:12px}
 .vs .sv{margin-left:4px}.vs .sv button{padding:5px 9px;display:grid;place-items:center}.sv svg{width:30px;height:30px}.duo li b svg{width:1em;height:1em;vertical-align:-.12em;margin-right:3px}
