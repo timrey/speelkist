@@ -1,5 +1,5 @@
 # Speelkist
-Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame, aankopen, tracking of externe bestanden.
+Zeven kinderspelletjes en een 3D-racegame (Toetertoer) en een 3D-bouwavontuur (Bakenwacht) als web-app. Geen reclame, aankopen, tracking of externe bestanden.
 
 - Statische bestanden: zet deze map op een webadres met https.
 - Op iPhone: open het adres in Safari, Deel, Zet op beginscherm. Open de app één keer vanaf het beginscherm met internet, tot er "Alles staat op dit toestel" staat.
@@ -17,3 +17,9 @@ Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame
 - "Voortgang meenemen" (bij de spelerskeuze) maakt een code met de gegevens van `speelkist-v1`, `toetertoer-v1` en `toetertoer-v2`.
 - Soorten races: race, beker (`CUPS`), tijdrit (medailletijden `MEDT`, meten met `t16.cjs`) en met twee. Opdrachten: `OPS`; ids niet hernoemen. De schim van de tijdrit staat in `toetertoer-schim` en mag verloren gaan.
 - Uitbrengen: `python3 uit.py [nieuwe bestanden]` kopieert alles, verhoogt `VERSION` en maakt de zip.
+
+## Bakenwacht (map nevel/)
+- Origineel bouwavontuur in 3D: zes streken, zes ruïnes met lichtpuzzels en bazen, een dorp dat je zelf bouwt. Ook "Vrij bouwen" zonder verhaal. Alle modellen worden in code gemaakt.
+- Bron in `nevel-bron/src`. Bouwen: `npm i three@0.188.0 esbuild`, dan `./app.sh` en `python3 uit.py` (kopieert, verhoogt VERSION, maakt de zip).
+- Voortgang staat in `nevel-v1` op het toestel en gaat mee met "Voortgang meenemen". Ids van bouwstukken (`PIECES`) en kisten nooit hernoemen.
+- Lettertypes Grenze en Alegreya Sans (OFL, zie `nevel/OFL.txt`), three.js (MIT). Muziek en stem: ElevenLabs.

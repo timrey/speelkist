@@ -78,7 +78,7 @@ function hub(){stop();const s=el('div','scr'),w=el('div','in');s.append(w);const
  const who=bt('who','',whoBox,'Speler kiezen');who.append(avatar(kid().av),el('span','',esc(kid().name)));
  bar.append(who,el('h1','',''),el('div','cnt',cntHtml(total(kid()))),sndBtn());w.append(bar);
  const grid=el('div','cards'),cv=[];
- if(!window.SK_PREVIEW){const rc=bt('card wide racer','<img alt="" src="racer/img/kaart.jpg"><b>Toetertoer</b><small>3D-racegame met vier werelden</small>',()=>{location.href='racer/index.html'});grid.append(rc)}
+ if(!window.SK_PREVIEW){grid.append(bt('card wide nevel','<img alt="" src="nevel/kaart.jpg"><b>Bakenwacht</b><small>3D-avontuur: bouw, ontdek en verjaag de mist</small>',()=>{location.href='nevel/index.html'}));const rc=bt('card wide racer','<img alt="" src="racer/img/kaart.jpg"><b>Toetertoer</b><small>3D-racegame met zeven werelden</small>',()=>{location.href='racer/index.html'});grid.append(rc)}
  for(const g of games){const n=starsOf(g.id).reduce((a,b)=>a+(b||0),0);const b=bt('card'+(g.wide?' wide':''),'',()=>levels(g));const k=el('canvas');b.append(k,el('b','',g.name),el('small','',`${g.genre}<br>${n} van ${g.levels*3} sterren`));grid.append(b);cv.push([g,k])}
  w.append(grid);const note=el('div','note');note.id='note';w.append(note);show(s);noteText();
  const D=Math.min(2,devicePixelRatio||1),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let last=-1;
@@ -97,7 +97,7 @@ function whoBox(){const col=el('div','col');const o=overlay(el('h2','','Wie spee
  if(mem.kids.length<4)col.append(bt('','Speler erbij',()=>{mem.kids.push({name:'Speler '+(mem.kids.length+1),av:mem.kids.length,stars:{},best:{}});save();o.remove();edit(mem.kids.length-1)}));
  col.append(bt('','Voortgang meenemen',()=>{o.remove();moveBox()}),bt('main','Klaar',()=>o.remove()));app().append(o)}
 /* ---- voortgang meenemen: een code met namen en sterren (ook van Toetertoer), die via het klembord gaat en nergens naartoe wordt gestuurd ---- */
-const RK=['toetertoer-v1','toetertoer-v2'],PRE='SPEELKIST1.';
+const RK=['toetertoer-v1','toetertoer-v2','nevel-v1'],PRE='SPEELKIST1.';
 function makeCode(){const r={};RK.forEach(k=>{try{const v=JSON.parse(localStorage.getItem(k));if(v)r[k]=v}catch(e){}});const b=new TextEncoder().encode(JSON.stringify({s:mem,r}));let t='';b.forEach(x=>t+=String.fromCharCode(x));return PRE+btoa(t).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 function readCode(v){try{const m=String(v).replace(/\s+/g,'').match(/SPEELKIST1\.([\w-]+)/);if(!m)return null;const t=atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),d=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(t,c=>c.charCodeAt(0))));
   const nums=(o,f)=>Object.fromEntries(Object.entries(o&&typeof o==='object'?o:{}).slice(0,40).map(([k,x])=>[k,f(x)])),n0=x=>Math.max(0,Math.floor(+x)||0);
@@ -108,7 +108,7 @@ function moveBox(){const col=el('div','col'),o=overlay(el('h2','','Voortgang mee
  col.append(bt('main','Kopieer de code',()=>{const code=makeCode(),hand=()=>{area.value=code;area.focus();area.select();msg.textContent='Kopieer de tekst in het vak hieronder.'};try{navigator.clipboard.writeText(code).then(()=>{msg.textContent='Gekopieerd. Open nu de nieuwe Speelkist en plak de code daar.'},hand)}catch(e){hand()}}),msg,area,
   bt('','Zet voortgang terug',()=>{const d=readCode(area.value);if(!d){msg.textContent='Deze code klopt niet. Kopieer ze opnieuw in haar geheel.';return}
    const c2=el('div','col'),q=overlay(el('h2','','Terugzetten?'),el('p','',d.s.kids.map(k=>esc(k.name)+': '+total(k)+' sterren').join('<br>')+'<br><br>Dit vervangt de namen en sterren die nu in deze app staan.'),c2);
-   c2.append(bt('main','Ja, terugzetten',()=>{const snd=mem.sound;mem=d.s;save();/* ook wissen wat niet in de code zit: een oude v2 zou anders voorgaan op v1 */RK.forEach(k=>{try{const v=d.r[k];if(v&&typeof v==='object')localStorage.setItem(k,JSON.stringify(v));else localStorage.removeItem(k)}catch(e){}});if(snd!==mem.sound)setSound(mem.sound);hub()}),bt('','Nee',()=>q.remove()));app().append(q)}),
+   c2.append(bt('main','Ja, terugzetten',()=>{const snd=mem.sound;mem=d.s;save();/* ook wissen wat niet in de code zit: een oude v2 zou anders voorgaan op v1 */RK.forEach(k=>{try{const v=d.r[k];if(v&&typeof v==='object')localStorage.setItem(k,JSON.stringify(v));else if(k!=='nevel-v1')localStorage.removeItem(k)}catch(e){}});if(snd!==mem.sound)setSound(mem.sound);hub()}),bt('','Nee',()=>q.remove()));app().append(q)}),
   bt('','Sluiten',()=>o.remove()));app().append(o)}
 function edit(i){const k=mem.kids[i],inp=el('input');inp.maxLength=12;inp.value=k.name;inp.setAttribute('aria-label','Naam');const p=el('div','row pick');
  AV.forEach((_,a)=>{const b=bt(a===k.av?'on':'','',()=>{k.av=a;[...p.children].forEach((x,j)=>x.className=j===a?'on':'')},'Dier '+(a+1));b.append(avatar(a));p.append(b)});
