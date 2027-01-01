@@ -90,3 +90,6 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @keyframes pp{40%{transform:scale(1.35)}}@keyframes pu{50%{transform:scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.act .it.has{animation:none}}
 .tiny .ov.res{padding-top:calc(var(--st) + 6px);padding-bottom:calc(var(--sb) + 4px)}.tiny .res .box{padding:8px 18px;gap:5px}.tiny .res .box h2{font-size:22px}.tiny .res .sts svg{width:30px;height:30px}
+.seg.jm button{padding:5px 11px;min-width:48px}.seg.jm svg{width:30px;height:30px;display:block}.opt{flex-wrap:wrap;justify-content:center}
+.cards b{white-space:nowrap}.low .pick .cards{gap:11px}
+.jm .on svg{filter:brightness(.3) saturate(.5)}
