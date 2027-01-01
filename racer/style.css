@@ -134,3 +134,15 @@ s{text-decoration:none;display:block;width:100%;height:100%}s svg{width:60%;heig
 .low .gar h1{font-size:34px}.low .gar:not(.drs){transform:translateY(-43%);gap:8px}
 
 .cards .gt{display:inline-flex;align-items:center;gap:3px;margin-left:auto;text-decoration:none;font-weight:600;font-size:14px}.cards .gt svg{width:17px;height:17px}
+/* twee spelers naast elkaar */
+.pane{position:absolute;top:0;bottom:0;width:50%;left:0;overflow:hidden}.pane.p1{left:50%}.pane.p0{border-right:3px solid var(--ink)}.pane.p1{border-left:3px solid var(--ink)}
+.pane .pos{left:14px;font-size:50px;-webkit-text-stroke-width:7px}.pane .pos small{font-size:19px}.pane.p0 .pos,.pane.p0 .info{left:calc(var(--sl) + 12px)}.pane.p1 .pos,.pane.p1 .info{left:auto;right:calc(var(--sr) + 14px);text-align:right;justify-content:flex-end}
+.pane .info{left:14px;top:calc(var(--st) + 62px);font-size:14px}
+.pane .act{right:12px;bottom:calc(var(--sb) + 10px)}.pane .act.lft{right:auto;left:12px}.pane.p0 .act.lft{left:calc(var(--sl) + 10px)}.pane.p1 .act:not(.lft){right:calc(var(--sr) + 10px)}
+.pane .act .dr{width:74px;height:74px}.pane .act .it{width:88px;height:88px}.pane .act .it svg{width:54px;height:54px}.pane .act .dr svg{width:38px;height:38px}
+.pane .zone b.l{left:6px}.pane .zone b.r{right:6px}.pane.p0 .zone b.l{left:calc(var(--sl) + 4px)}.pane.p1 .zone b.r{right:calc(var(--sr) + 4px)}.pane .zone b svg{width:40px;height:40px}
+.pane .say{font-size:30px;top:26%}.wie2{position:absolute;left:0;right:0;top:36%;text-align:center;font-weight:700;font-size:30px;color:var(--sun);-webkit-text-stroke:7px var(--ink);paint-order:stroke fill;pointer-events:none}
+.mid2{position:absolute;left:50%;top:calc(var(--st) + 6px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px}.mid2 #map{width:84px;height:84px}
+.duo li img{width:34px;height:34px}.duo li em{font-style:normal;display:inline-flex;align-items:center;gap:3px;margin-left:10px}.duo li em svg{width:20px;height:20px}
+.res .duo li img{width:36px;height:36px;flex:none}.res .duo li{align-items:center;justify-content:flex-start}.res .duo li span{flex:1}.res .duo li em{margin:0 0 0 6px}.res .duo li em svg{width:20px;height:20px;vertical-align:0}.low .res .duo{gap:4px;margin-bottom:2px}.low .res .duo li{padding-top:3px;padding-bottom:3px}
+.box .duo li em svg{width:20px!important;height:20px!important}
