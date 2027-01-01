@@ -8,7 +8,7 @@ Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame
 - Muziek, geluiden en stem ("Emma", Vlaams): gemaakt met ElevenLabs. Lettertype: Fredoka (OFL).
 
 ## Toetertoer (map racer/)
-- Originele 3D-race met veertien dieren, drie snelheden en zeven werelden: Jungle (vier sferen, ook regen), Ruimte (raketten), Snoepland, Onderwater (duikboten), Speelkamer (`speel.js`), Dinovallei (`dino.js`) en Piratenbaai (`piraat.js`). Banen staan in `track.js`, de nieuwe werelden in `worlds.js` met gedeeld gereedschap in `kit.js`. Alle modellen, decors en texturen worden in code gemaakt, er zijn geen modellen van anderen gebruikt.
+- Originele 3D-race met veertien dieren, een bouwdoos om zelf banen te tekenen, drie snelheden en zeven werelden: Jungle (vier sferen, ook regen), Ruimte (raketten), Snoepland, Onderwater (duikboten), Speelkamer (`speel.js`), Dinovallei (`dino.js`) en Piratenbaai (`piraat.js`). Banen staan in `track.js`, de nieuwe werelden in `worlds.js` met gedeeld gereedschap in `kit.js`. Alle modellen, decors en texturen worden in code gemaakt, er zijn geen modellen van anderen gebruikt.
 - Bron in `racer-bron/src`. Bouwen: `npm i three@0.188.0 esbuild` en `npx esbuild src/game.js --bundle --minify --target=safari16 --outfile=../racer/toetertoer.js`.
 - 3D-bibliotheek: three.js (MIT). Nieuwe bestanden in `racer/` ook in `RACER` in `sw.js` zetten.
 - Muziek, geluiden en stem: ElevenLabs. Records, sterren en kleren staan alleen op het toestel (`toetertoer-v2`, per speler van Speelkist; `toetertoer-v1` is de oude gedeelde stand).
