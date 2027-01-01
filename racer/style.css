@@ -152,3 +152,6 @@ s{text-decoration:none;display:block;width:100%;height:100%}s svg{width:60%;heig
 
 .por{grid-template-columns:repeat(6,1fr);width:min(100%,366px);gap:5px}.tiny .por{width:min(100%,310px)}
 .tiny .gar .row{gap:8px}.tiny .gar .row .big,.tiny .gar .row .sm{font-size:16px;padding-left:10px;padding-right:10px;min-width:0}
+.pos>svg{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.08em}.kl.rood{background:#e8432f;color:#fff}.info .kl{font-variant-numeric:tabular-nums}.pick .mds button{padding-left:12px;padding-right:12px}
+.vs .sv{margin-left:4px}.vs .sv button{padding:5px 9px;display:grid;place-items:center}.sv svg{width:30px;height:30px}.duo li b svg{width:1em;height:1em;vertical-align:-.12em;margin-right:3px}
+.vs .sv{background:#0d2f2888;border-radius:14px}.vs .sv button{background:none}.vs .sv button.on{background:var(--sun)}.duo li b{display:flex;align-items:center;justify-content:flex-end;gap:5px}.duo li b svg{width:24px;height:24px;margin:0;flex:none}
