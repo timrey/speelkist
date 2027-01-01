@@ -11,6 +11,7 @@ Zeven kinderspelletjes en een 3D-racegame (Toetertoer) als web-app. Geen reclame
 - Originele 3D-race met zes dieren, drie snelheden en vier werelden: Jungle (drie tijdstippen), Ruimte (raketten), Snoepland en Onderwater (duikboten). Banen staan in `track.js`, de nieuwe werelden in `worlds.js` met gedeeld gereedschap in `kit.js`. Alle modellen, decors en texturen worden in code gemaakt, er zijn geen modellen van anderen gebruikt.
 - Bron in `racer-bron/src`. Bouwen: `npm i three@0.188.0 esbuild` en `npx esbuild src/game.js --bundle --minify --target=safari16 --outfile=../racer/toetertoer.js`.
 - 3D-bibliotheek: three.js (MIT). Nieuwe bestanden in `racer/` ook in `RACER` in `sw.js` zetten.
-- Muziek, geluiden en stem: ElevenLabs. Records en sterren staan alleen op het toestel (`toetertoer-v1`).
+- Muziek, geluiden en stem: ElevenLabs. Records, sterren en kleren staan alleen op het toestel (`toetertoer-v2`, per speler van Speelkist; `toetertoer-v1` is de oude gedeelde stand).
+- Werelden komen vrij met verzamelde sterren (`NEED` in `game.js`: Ruimte 5, Snoepland 12, Onderwater 20). Aankleden: lijst en modellen in `look.js`, plaatjes in `racer/img/spul.webp` (maken met `racer-bron/spul.cjs`). Ids in `look.js` niet hernoemen: ze zitten in de bewaarde spelers.
 - App-icoon: `assets/app-*.png`. Geef een nieuw icoon een nieuwe bestandsnaam, anders blijft Safari het oude tonen.
 - "Voortgang meenemen" (bij de spelerskeuze) maakt een code met de gegevens van `speelkist-v1`, `toetertoer-v1` en `toetertoer-v2`.

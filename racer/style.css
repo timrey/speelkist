@@ -93,3 +93,22 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .seg.jm button{padding:5px 11px;min-width:48px}.seg.jm svg{width:30px;height:30px;display:block}.opt{flex-wrap:wrap;justify-content:center}
 .cards b{white-space:nowrap}.low .pick .cards{gap:11px}
 .jm .on svg{filter:brightness(.3) saturate(.5)}
+
+/* spelers, slotjes en de kledingkast */
+.chip{display:flex;align-items:center;gap:6px;height:50px;padding:0 15px;border-radius:25px;background:#0d2f28b8;font-weight:600;min-width:0}.chip span{max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chip svg{width:24px;height:24px;flex:none}
+.gar .row .big{flex:1;padding-left:12px;padding-right:12px;white-space:nowrap}
+.cards button{position:relative}.cards .dicht img{filter:grayscale(.75) brightness(.55)}.cards .dicht i{position:absolute;left:0;right:0;top:0;height:58%;display:grid;place-items:center}.cards .dicht i svg{width:46px;height:46px;background:var(--sun);border-radius:50%;padding:9px}.cards .dicht span{font-weight:600}
+.nee{animation:nee .4s}@keyframes nee{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+.drs{gap:10px}.drs h2{font-size:25px;line-height:1.15;font-weight:700;text-shadow:0 2px 3px #000a;display:flex;align-items:center;gap:10px;white-space:nowrap}.drs h2 span{display:flex;align-items:center;gap:4px;font-size:17px;background:#0d2f28d0;border-radius:12px;padding:2px 10px}.drs h2 svg{width:18px;height:18px}
+.tabs,.kast{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}.tabs{background:#0d2f28c8;border-radius:18px;padding:4px;gap:3px}.tabs button{height:46px;border-radius:14px;display:grid;place-items:center;padding:0}.tabs button.on{background:var(--teal)}.tabs svg{width:30px;height:30px}.tabs s{width:40px;height:40px}
+.kast button{aspect-ratio:1;border-radius:15px;background:var(--cream);border:3px solid transparent;padding:0;position:relative;display:grid;place-items:center;overflow:hidden}.kast button.on{border-color:var(--or);box-shadow:0 0 0 3px var(--sun)}
+s{text-decoration:none;display:block;width:100%;height:100%}s svg{width:60%;height:60%;margin:20%}s.kl{width:74%;height:74%;border-radius:50%;box-shadow:inset 0 -4px 8px #0003,0 0 0 2px #0d2f2833}
+.kast .dicht{background:#a79c83}.kast .dicht s{opacity:.45}.kast em{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:1px;font-style:normal;font-weight:700;font-size:14px;line-height:1;background:var(--ink);color:var(--cream);border-radius:10px 0 0 0;padding:3px 5px}.kast em svg{width:13px;height:13px}
+.sm.dob{padding:0;width:62px;display:grid;place-items:center;flex:none}.dob svg{width:36px;height:36px}
+.box div svg{vertical-align:-3px}.res .box>div>svg{width:20px;height:20px}.wie .sm{display:flex;align-items:center;gap:6px}.wie .sm span{flex:1;text-align:left;overflow:hidden;text-overflow:ellipsis}.wie .sm svg{width:24px;height:24px}.wie .sm.on{background:var(--sun)}
+.nw{background:#08221cd0;z-index:3}.nw .box{animation:pp2 .45s}.nw .box>img{width:min(100%,46vh);margin:0 auto;border-radius:16px;aspect-ratio:2;object-fit:cover}.rot .nw .box>img{width:min(100%,46vw)}.nw .row{align-items:center}.nw .row>*{flex:1;padding-left:8px;padding-right:8px;white-space:nowrap}
+.buit{display:flex;justify-content:center;gap:10px}.buit div{width:78px}.buit s{height:72px;background-color:#fff;border-radius:16px}.buit s.kl{width:60px;height:60px;margin:6px auto;border-radius:50%}.buit small{display:block;font-size:13px;line-height:1.1;font-weight:600}
+@keyframes pp2{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.05);opacity:1}}
+.tiny .drs{gap:7px}.tiny .drs h2{font-size:21px}.tiny .tabs button{height:38px}.tiny .tabs s{width:34px;height:34px}.tiny .kast{gap:6px}.tiny .drs .big,.tiny .drs .sm{min-height:44px;padding-top:5px;padding-bottom:5px}.tiny .gar{gap:9px}
+.low .nw .box{gap:8px}.low .buit div{width:78px}.low .buit s{height:58px}.low .buit s.kl{width:50px;height:50px;margin:4px auto}
+.tiny .res .box{font-size:15px;line-height:1.15;gap:4px;padding:6px 16px}.tiny .res .box h2{font-size:20px}.tiny .res .sts svg{width:24px;height:24px}.tiny .res .sts svg:nth-child(2){width:28px;height:28px}.tiny .res .big{min-height:44px;padding:5px}.tiny .rank{gap:4px 8px}
