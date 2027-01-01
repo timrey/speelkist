@@ -7,7 +7,10 @@ html,body{height:100%;overflow:hidden;background:var(--ink);color:var(--cream);f
 .rot #stage{transform-origin:0 0;--sl:env(safe-area-inset-top,0px);--sr:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-left,0px)}
 #gl,#ui{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
 #ui{pointer-events:none}:where(#ui>*){pointer-events:auto}
-#load{position:absolute;inset:0;z-index:30;display:grid;place-content:center;text-align:center;gap:10px;background:radial-gradient(circle at 50% 40%,#1c6a52,#0d2f28 70%);transition:opacity .45s}
+/* laadscherm staat los van #stage en draait met alleen CSS mee, ook als het script nog bezig of nog niet geladen is */
+#load{position:fixed;inset:0;z-index:30;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 50% 40%,#1c6a52,#0d2f28 70%);transition:opacity .45s;touch-action:none}
+#load>div{display:grid;gap:10px;justify-items:center;width:max-content;max-width:90vmax}
+@media (orientation:portrait){#load>div{justify-self:center;transform:rotate(90deg)}.plat #load>div{transform:none}}
 #load.off{opacity:0;pointer-events:none}
 .logo{font-weight:700;font-size:clamp(40px,11vmin,84px);line-height:.95;color:var(--sun);-webkit-text-stroke:.16em #8c2413;paint-order:stroke fill;filter:drop-shadow(0 .07em 0 #5a150c)}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
@@ -155,3 +158,4 @@ s{text-decoration:none;display:block;width:100%;height:100%}s svg{width:60%;heig
 .pos>svg{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.08em}.kl.rood{background:#e8432f;color:#fff}.info .kl{font-variant-numeric:tabular-nums}.pick .mds button{padding-left:12px;padding-right:12px}
 .vs .sv{margin-left:4px}.vs .sv button{padding:5px 9px;display:grid;place-items:center}.sv svg{width:30px;height:30px}.duo li b svg{width:1em;height:1em;vertical-align:-.12em;margin-right:3px}
 .vs .sv{background:#0d2f2888;border-radius:14px}.vs .sv button{background:none}.vs .sv button.on{background:var(--sun)}.duo li b{display:flex;align-items:center;justify-content:flex-end;gap:5px}.duo li b svg{width:24px;height:24px;margin:0;flex:none}
+.spi img{transform:scaleX(-1)}.spb button{padding:5px 11px;min-width:48px}.spb svg{width:30px;height:30px;display:block}.big.grijs{background:#b9b6a8;box-shadow:none}
